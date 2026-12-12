@@ -15,9 +15,11 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+<img width="1600" height="900" alt="expt5 de fun v" src="https://github.com/user-attachments/assets/d494ca83-f1df-4ce1-937e-9a315b60c262" />
 
 ## Testbench Program
 
+<img width="1600" height="900" alt="expt5 de tb" src="https://github.com/user-attachments/assets/892ff543-0b82-48bc-815b-64b1599b2e93" />
 
 
 ## Truth Table
@@ -79,6 +81,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 **## Output**
 
+<img width="1600" height="900" alt="expt5 de output" src="https://github.com/user-attachments/assets/aa40306e-b4b7-413a-b518-2dead097cd03" />
 
 ## Viva-Voce Questions
 
